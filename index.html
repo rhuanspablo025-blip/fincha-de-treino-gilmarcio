@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#10B981">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -63,7 +63,11 @@
         .tab-transition {
             transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
         }
-    </style>
+    
+/* Keyboard focus and motion preferences remain visible in the app. */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #10b981;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen pb-32 font-sans antialiased selection:bg-brand selection:text-slate-900">
 
